@@ -1,6 +1,6 @@
 cask "valcast" do
-  version "0.9.3"
-  sha256 "8d3d874cdd44d7391b779ce207206bd51ff04dd05e63464da92f6ea562d567c9"
+  version "0.10.0"
+  sha256 "07c6139a7ce3a97e9f64467ba17fc61d5cbb3873868795bcdb16d994c0b17ec0"
 
   url "https://github.com/RVP97/valcast/releases/download/v#{version}/Valcast-#{version}.dmg"
   name "Valcast"
